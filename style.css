@@ -149,3 +149,5 @@ footer {
 
 /* Active nav item */
 nav.top a.current { color: var(--text); font-weight: 700; }
+a.pub-title { color: var(--blue); }
+a.pub-title:hover { color: var(--blue-hover); }
