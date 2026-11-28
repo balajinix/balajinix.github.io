@@ -36,13 +36,12 @@
 </head>
 <body>
 
-<nav class="top" aria-label="Sections">
+<nav class="top" aria-label="Site">
   <div class="inner">
-    <a class="brand" href="#">Balaji Ganesan</a>
+    <a class="brand" href="index.html">Balaji Ganesan</a>
     <a href="#news">News</a>
     <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#experience">Experience</a>
+    <a href="publications.html">Publications</a>
     <a href="Balaji_Ganesan_CV.pdf">CV</a>
   </div>
 </nav>
@@ -54,19 +53,20 @@
     <h1>Balaji Ganesan</h1>
     <p class="role">Senior Research Engineer &middot; IBM Master Inventor<br>IBM Software Innovation Lab, Bengaluru</p>
     <p>
-      I build knowledge graphs and the AI systems that reason over them. I currently lead research on the
-      <strong>Unified Knowledge Graph</strong> for IBM Automation products, including
-      <strong>IBM Concert Protect</strong>, where the graph gives an AI agent the evidence it needs to decide whether a
-      vulnerability is actually exploitable in a given deployment.
+      I am a Senior Research Engineer and IBM Master Inventor specializing in knowledge graph construction,
+      LLM post-training, uncertainty quantification, agentic AI, security and trustworthy AI.
     </p>
     <p>
-      My recent work covers LLM post-training, uncertainty quantification, text-to-SQL and text-to-GraphQL,
-      agentic AI and trustworthy AI, with papers at EMNLP, UAI, IJCAI and NeurIPS. Before IBM Research (2016&ndash;2026),
-      I worked on computational advertising at Yahoo, web search at Guruji.com, and NLP products at early-stage startups.
-      I received my MS in Computer Science from the <a href="https://www2.cs.arizona.edu/~balaji/">University of Arizona</a>.
+      I have contributed to IBM Concert Protect, IBM Granite post-training and BIRD text-to-SQL benchmarking,
+      and to peer-reviewed research at EMNLP, UAI and IJCAI. I have experience developing security-sensitive
+      AI agents and translating research into enterprise products.
+    </p>
+    <p>
+      My work experience spans research, computational advertising, search and startups. Before joining IBM Research
+      in 2016, I worked at Yahoo, Near, Guruji.com and early-stage startups. I received my MS in Computer Science from the
+      <a href="https://www2.cs.arizona.edu/~balaji/">University of Arizona</a>.
     </p>
     <div class="links">
-      <a href="Balaji_Ganesan_CV.pdf">CV (PDF)</a><span class="sep">|</span>
       <a href="https://scholar.google.com/citations?user=G4ze57oAAAAJ&amp;hl=en">Google Scholar</a><span class="sep">|</span>
       <a href="https://research.ibm.com/people/balaji-ganesan">IBM Research</a><span class="sep">|</span>
       <a href="https://github.com/balajinix">GitHub</a><span class="sep">|</span>
@@ -104,199 +104,136 @@
     <li>Explainable graph learning</li>
   </ul>
 
-  <h3>Current projects</h3>
-  <div class="project">
-    <div class="title">Unified Knowledge Graph for IBM Concert Protect</div>
-    <div class="meta">Architect and implementer</div>
-    <p>An end-to-end pipeline that combines asset graphs, code analysis, asset scanning, and observability and infrastructure data. The graph supplies contextual evidence to an AI agent that assesses whether known vulnerabilities are exploitable in their deployment environment.</p>
-  </div>
-  <div class="project">
-    <div class="title">IBM Concert Infragraph</div>
-    <div class="meta">Architect, eight-member team</div>
-    <p>A general version of the Unified Knowledge Graph. I own the data access layer, correlation, relation prediction and graph population.</p>
-  </div>
-  <div class="project">
-    <div class="title">Map-Reflect</div>
-    <div class="meta">Research lead</div>
-    <p>Uncertainty-guided reflection for schema mapping, used to create data models, data access layers and data correlation across several products.</p>
-  </div>
-  <div class="project">
-    <div class="title">ICeBERG</div>
-    <div class="meta">Research lead</div>
-    <p>Change impact analysis for infrastructure code: a framework for evaluating coding harnesses and preventing harmful changes.</p>
+  <div class="theme">
+    <h4>Knowledge graphs for security and IT automation</h4>
+    <p>
+      I lead research on the <strong>Unified Knowledge Graph (UKG)</strong> for IBM Automation products. For
+      <strong>IBM Concert Protect</strong>, I architected and implemented the UKG for agentic vulnerability
+      exploitability analysis: an end-to-end pipeline that integrates asset graphs, code analysis, asset scanning,
+      and observability and infrastructure data. The graph provides contextual evidence that lets an AI agent judge
+      whether an identified vulnerability is actually exploitable in its deployment environment.
+    </p>
+    <ul>
+      <li><strong>IBM Concert Infragraph</strong> generalizes the UKG. As architect in an eight-member team, I own the data access layer, correlation, relation prediction and graph population.</li>
+      <li><strong>Map-Reflect</strong> uses uncertainty-guided reflection for schema mapping. It has been used to create data models, implement the data access layer and correlate data across multiple products.</li>
+      <li><strong>ICeBERG</strong> studies change impact analysis in infrastructure code, with a framework for evaluating coding harnesses and preventing harmful changes.</li>
+    </ul>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue review">Under review</span> Map-Reflect: Uncertainty-Guided Reflection for Schema Mapping</span>
+      <span class="related-item"><span class="venue review">Under review</span> COMRADES: Benchmarking Communication Robustness among Data Agents in Enterprise Systems</span>
+      <span class="related-item"><span class="venue review">Under review</span> Robust Agents Using Shared Context Graphs</span>
+      <span class="related-item"><span class="venue review">Under review</span> ORBIT: Objective Reasoning Benchmark for ITOps Automation</span>
+    </div>
   </div>
 
-  <h3>Earlier at IBM Research</h3>
-  <div class="project">
-    <div class="title">Uncertainty quantification for text-to-SQL</div>
-    <p>UQ for text-to-SQL in IBM watsonx.data, including the SIMBA method (EMNLP 2025 Findings). Contributed to IBM Research&rsquo;s ExSL + granite-34b-code submission to the BIRD leaderboard.</p>
+  <div class="theme">
+    <h4>Uncertainty quantification for LLMs</h4>
+    <p>
+      Knowing when a model&rsquo;s answer can be trusted matters most when that answer is a database query. I worked on
+      uncertainty quantification for text-to-SQL in <strong>IBM watsonx.data</strong>, developing the
+      <strong>SIMBA</strong> method, which aggregates similarity across sampled outputs to estimate confidence in
+      black-box LLMs. Related work examines the consistency hypothesis behind such methods, and classifying task
+      correctness from similarity features. I also contributed to IBM Research&rsquo;s
+      <strong>ExSL + granite-34b-code</strong> submission to the BIRD text-to-SQL leaderboard.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">EMNLP 2025 Findings</span> SIMBA UQ: Similarity-Based Aggregation for Uncertainty Quantification in Large Language Models</span>
+      <span class="related-item"><span class="venue">UAI 2025</span> The Consistency Hypothesis in Uncertainty Quantification for Large Language Models</span>
+      <span class="related-item"><span class="venue">ICLR 2025 Workshop</span> Assessing Confidence in LLMs by Classifying Task Correctness using Similarity Features</span>
+      <span class="related-item"><span class="venue">NeurIPS 2024 Workshop</span> Consistency-based Black-box Uncertainty Quantification for Text-to-SQL</span>
+    </div>
   </div>
-  <div class="project">
-    <div class="title">Text-to-GraphQL and IBM Granite</div>
-    <p>Led research on GraphQL-based multi-agent systems for ITOps observability. Post-trained Granite 3.1-8B and Granite 4 models for NL-to-GraphQL, checking cross-task regressions with a mixed replay buffer. Also worked on uncertainty-aware post-training for structured code generation.</p>
+
+  <div class="theme">
+    <h4>LLM post-training for structured code generation</h4>
+    <p>
+      I contributed GraphQL and text-to-SQL capabilities to <strong>IBM Granite</strong> models, post-training
+      Granite 3.1-8B and Granite 4 series models for NL-to-GraphQL on IBM&rsquo;s llm-build platform. These models
+      were evaluated on NL2GraphQL benchmarks, with cross-task regressions tested using a mixed replay buffer.
+    </p>
+    <p>
+      Related research covers model-state-aware adaptive fine-tuning through entropy-guided inter-category sampling,
+      and uncertainty-aware post-training that uses confidence-dependent cross-entropy and frozen-teacher
+      KL-divergence losses.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">CODS 2026</span> Adaptive Language Model Tuning for Enterprise Code Generation</span>
+    </div>
   </div>
-  <div class="project">
-    <div class="title">Explainability for IBM Match 360</div>
-    <p>Co-led a 12-member team on graph neural networks and explainability for entity matching and link prediction in IBM Match 360 and Cloud Pak for Data.</p>
+
+  <div class="theme">
+    <h4>Text-to-GraphQL and API-calling agents</h4>
+    <p>
+      I led research on GraphQL-based multi-agent systems for ITOps observability, where a GraphQL schema serves as a
+      typed data access layer that LLM agents can query. I built the <strong>IBM Think 2025</strong> demo on this
+      data access layer for IBM Project Solis. Our GraphQLRestBench work studies sequential API calls and their
+      input&ndash;output dependencies, and follow-up work uses reinforcement learning over graphs to sequence API calls.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">EMNLP 2024</span> Sequential API Function Calling Using GraphQL Schema</span>
+      <span class="related-item"><span class="venue">IJCAI 2024 Demo</span> LLM-powered GraphQL Generator for Data Retrieval</span>
+      <span class="related-item"><span class="venue">LoG 2024</span> Graph-Guided API Sequencing with Reinforcement Learning</span>
+      <span class="related-item"><span class="venue">IJCAI 2024 Workshop</span> A Framework for Agents Guiding Foundation Models through Knowledge and Reasoning</span>
+    </div>
   </div>
-  <div class="project">
-    <div class="title">NLP for enterprise knowledge graphs</div>
-    <p>Automatic knowledge base construction, de-identification of PII in medical text, fine-grained classification of personal data entities, and the Anu question answering system for regulatory compliance.</p>
+
+  <div class="theme">
+    <h4>Explainable graph learning and entity resolution</h4>
+    <p>
+      I co-led a 12-member research team on graph neural networks and explainability for
+      <strong>IBM Match 360</strong> and IBM Cloud Pak for Data, architecting solutions for large entity explanation
+      (LEX), entity matching and link prediction. I directed related intern research on explainable entity matching
+      (xEM) and on non-obvious relationship detection, and worked on automatically evaluating GNN explanations.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">EDBT 2020</span> An Integrated Graph Neural Network for Supervised Non-obvious Relationship Detection in Knowledge Graphs</span>
+      <span class="related-item"><span class="venue">NeurIPS 2020 Demo</span> xLP: Explainable Link Prediction Demo</span>
+      <span class="related-item"><span class="venue">NeurIPS 2021 Demo</span> Automated Evaluation of GNN Explanations with Neuro Symbolic Reasoning</span>
+      <span class="related-item"><span class="venue">CODS-COMAD 2023 Demo</span> xEM: Explainable Entity Matching in Customer 360</span>
+      <span class="related-item"><span class="venue">ICML 2021 XAI</span> Towards Automated Evaluation of Explanations in Graph Neural Networks</span>
+    </div>
   </div>
+
+  <div class="theme">
+    <h4>NLP for enterprise knowledge graphs and privacy</h4>
+    <p>
+      My earlier work at IBM Research focused on automatic knowledge base construction from enterprise text. I co-led a
+      six-member team on de-identifying PII in medical text documents, led a team on fine-grained classification of
+      personal data entities, and led a five-member team that built the <strong>Anu</strong> question answering
+      system for regulatory compliance, in a research collaboration with Equitas Bank.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">ISWC 2020 Industry</span> Anu Question Answering System</span>
+      <span class="related-item"><span class="venue">CODS-COMAD 2022</span> Fine Grained Classification of Personal Data Entities with Language Models</span>
+      <span class="related-item"><span class="venue">PAKDD 2021 DARAI</span> Data Augmentation for Personal Knowledge Graph Population</span>
+      <span class="related-item"><span class="venue">CODS-COMAD 2024</span> Document Structure Aware Relation Extraction for Semantic Automation</span>
+      <span class="related-item"><span class="venue">IT Professional 2017</span> Cognitive Compliance for Financial Regulations</span>
+    </div>
+  </div>
+
+  <div class="theme">
+    <h4>Legal NLP and responsible AI</h4>
+    <p>
+      I have worked on legal knowledge graphs and legal-domain language
+      models, and co-presented a tutorial on legal text analytics. I co-authored the
+      <strong>NASSCOM Responsible AI toolkit</strong>, including the Responsible AI Architect&rsquo;s Guide.
+    </p>
+    <div class="related"><span class="label">Related:</span>
+      <span class="related-item"><span class="venue">IJCAI 2024 LKM</span> InLegalLLaMA: Indian Legal Knowledge Enhanced Large Language Models</span>
+      <span class="related-item"><span class="venue">KDD 2021 KG Workshop</span> Similar Cases Recommendation using Legal Knowledge Graphs</span>
+      <span class="related-item"><span class="venue">NeurIPS 2021 CtrlGen</span> Fair Data Generation using Language Models with Hard Constraints</span>
+    </div>
+  </div>
+
+  <p class="pub-note" style="margin-top:14px">See all <a href="publications.html">publications</a> or the <a href="Balaji_Ganesan_CV.pdf">CV</a> for full details.</p>
 </section>
 
-<section id="publications">
-  <h2>Publications</h2>
-  <p class="pub-note">Full list on <a href="https://scholar.google.com/citations?user=G4ze57oAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-
-  <h3>Research papers</h3>
-  <ol class="pubs">
-    <li><span class="venue review">Under review</span><span class="pub-title">Map-Reflect: Uncertainty-Guided Reflection for Schema Mapping</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Avirup Saha, Gunjan Siddharth, Dhanya Mathews, Ravi Jagannathan, Amit Paradkar, Pratibha Moogi</span></li>
-    <li><span class="venue">CODS 2026</span><span class="pub-title">Adaptive Language Model Tuning for Enterprise Code Generation</span><br>
-      <span class="pub-authors">Romit Jain, Yuya Jeremy, Mehant Kammakomati, Padmanabha Venkatagiri Seshadri, Amal Joe R S, Chad Deluca, Hima Patel, <span class="me">Balaji Ganesan</span>, Ashok P Prakash, Praveen Jayachandran</span></li>
-    <li><span class="venue">EMNLP 2025 Findings</span><span class="pub-title">SIMBA UQ: Similarity-Based Aggregation for Uncertainty Quantification in Large Language Models</span><br>
-      <span class="pub-authors">Debarun Bhattacharjya, <span class="me">Balaji Ganesan</span>, Junkyu Lee, Radu Marinescu, Katsiaryna Mirylenka, Michael Glass, Xiao Shou</span></li>
-    <li><span class="venue">UAI 2025</span><span class="pub-title">The Consistency Hypothesis in Uncertainty Quantification for Large Language Models</span><br>
-      <span class="pub-authors">Quan Xiao, Debarun Bhattacharjya, <span class="me">Balaji Ganesan</span>, Radu Marinescu, Katsiaryna Mirylenka, Nhan H Pham, Michael Glass, Junkyu Lee</span></li>
-    <li><span class="venue">EMNLP 2024</span><span class="pub-title">Sequential API Function Calling Using GraphQL Schema</span><br>
-      <span class="pub-authors">Avirup Saha, Lakshmi Mandal, <span class="me">Balaji Ganesan</span>, Sambit Ghosh, Renuka Sindhgatta, Carlos Eberhardt, Dan Debrunner, Sameep Mehta</span></li>
-    <li><span class="venue">LoG 2024</span><span class="pub-title">Graph-Guided API Sequencing with Reinforcement Learning</span><br>
-      <span class="pub-authors">Lakshmi Mandal, <span class="me">Balaji Ganesan</span>, Avirup Saha, Renuka Sindhgatta</span></li>
-    <li><span class="venue">CODS-COMAD 2024</span><span class="pub-title">Document Structure Aware Relation Extraction for Semantic Automation</span><br>
-      <span class="pub-authors">Ayush Kumar, Abhay Shalghar, Harsh Chauhan, <span class="me">Balaji Ganesan</span>, Ritwik Chaudhuri, Aswin Kannan</span></li>
-    <li><span class="venue">CODS-COMAD 2023</span><span class="pub-title">Short Text Clustering in Continuous Time Using Stacked Dirichlet-Hawkes Process with Inverse Cluster Frequency Prior</span><br>
-      <span class="pub-authors">Avirup Saha, <span class="me">Balaji Ganesan</span></span></li>
-    <li><span class="venue">ICON 2023</span><span class="pub-title">Infusing Knowledge into Large Language Models with Contextual Prompts</span><br>
-      <span class="pub-authors">Kinshuk Vasisht, <span class="me">Balaji Ganesan</span>, Vikas Kumar, Vasudha Bhatnagar</span></li>
-    <li><span class="venue">ICON 2023</span><span class="pub-title">Automated Answer Validation using Text Similarity</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Arjun Ravikumar, Lakshay Piplani, Rini Bhaumik, Dhivya Padmanaban, Shwetha N, Chetan Adhikary, Subhash Deshapogu</span></li>
-    <li><span class="venue">CODS-COMAD 2022</span><span class="pub-title">Fine Grained Classification of Personal Data Entities with Language Models</span><br>
-      <span class="pub-authors">Abhinav Nagpal, Riddhiman Dasgupta, <span class="me">Balaji Ganesan</span></span></li>
-    <li><span class="venue">EDBT 2020</span><span class="pub-title">An Integrated Graph Neural Network for Supervised Non-obvious Relationship Detection in Knowledge Graphs</span><br>
-      <span class="pub-authors">Phillipp Muller, Xiao Qin, <span class="me">Balaji Ganesan</span>, Nasrullah Sheikh, Berthold Reinwald</span></li>
-    <li><span class="venue">arXiv 2018</span><span class="pub-title">Fine Grained Classification of Personal Data Entities</span><br>
-      <span class="pub-authors">Riddhiman Dasgupta, <span class="me">Balaji Ganesan</span>, Aswin Kannan, Berthold Reinwald, Arun Kumar</span></li>
-  </ol>
-
-  <h3>Industry, demo and tutorial papers</h3>
-  <ol class="pubs">
-    <li><span class="venue review">Under review</span><span class="pub-title">COMRADES: Benchmarking Communication Robustness among Data Agents in Enterprise Systems</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Pratik Mishra, Dhanya Mathews, et al.</span></li>
-    <li><span class="venue review">Under review</span><span class="pub-title">Robust Agents Using Shared Context Graphs</span><br>
-      <span class="pub-authors">Kartik Batta, <span class="me">Balaji Ganesan</span>, Prateeti Mohapatra</span></li>
-    <li><span class="venue review">Under review</span><span class="pub-title">ORBIT: Objective Reasoning Benchmark for ITOps Automation</span><br>
-      <span class="pub-authors">Sathwik Narkedimilli, Rakshit Verma, Rahul Soni, Ankit Kushwaha, <span class="me">Balaji Ganesan</span>, Kaustabha Ray, Sunil Saumya, Pratibha Moogi</span></li>
-    <li><span class="venue">IJCAI 2024 Demo</span><span class="pub-title">LLM-powered GraphQL Generator for Data Retrieval</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Sambit Ghosh, Nitin Gupta, Manish Kesarwani, Sameep Mehta, Renuka Sindhgatta</span></li>
-    <li><span class="venue">CODS-COMAD 2023 Demo</span><span class="pub-title">xEM: Explainable Entity Matching in Customer 360</span><br>
-      <span class="pub-authors">Sukriti Jaitly, Deepa Mariam George, <span class="me">Balaji Ganesan</span>, Muhammed Ameen, Srinivas Pusapati</span></li>
-    <li><span class="venue">CODS-COMAD 2023 Tutorial</span><span class="pub-title">Semantic Automation for Data Discovery</span><br>
-      <span class="pub-authors">Rajmohan C, Ritwik Chaudhuri, <span class="me">Balaji Ganesan</span>, Anupam Sanghi, Arvind Agarwal, Sameep Mehta</span></li>
-    <li><span class="venue">ICON 2022 Tutorial</span><span class="pub-title">Legal Text Analytics</span><br>
-      <span class="pub-authors">Vasudha Bhatnagar, Vikas Kumar, <span class="me">Balaji Ganesan</span>, Muhammad Abulaish, Parikshet Sirohi, Ashwini Siwal</span></li>
-    <li><span class="venue">ICON 2022 Tutorial</span><span class="pub-title">Advances in NLP Research for Automated Business Intelligence</span><br>
-      <span class="pub-authors">Vinayak Gupta, Rajmohan C, Ritwik Chaudhuri, Ankush Gupta, <span class="me">Balaji Ganesan</span>, Arvind Agarwal, Sameep Mehta</span></li>
-    <li><span class="venue">NeurIPS 2021 Demo</span><span class="pub-title">Automated Evaluation of GNN Explanations with Neuro Symbolic Reasoning</span><br>
-      <span class="pub-authors">Vanya BK, <span class="me">Balaji Ganesan</span>, Muhammed Ameen, Devbrat Sharma, Arvind Agarwal</span></li>
-    <li><span class="venue">NeurIPS 2020 Demo</span><span class="pub-title">xLP: Explainable Link Prediction Demo</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Matheen Ahmed Pasha, Sumit Bhatia, Srinivasa Parkala, Neeraj R Singh, Gayatri Mishra, Hima Patel, Somashekar Naganna, Sameep Mehta</span></li>
-    <li><span class="venue">ISWC 2020 Industry</span><span class="pub-title">Anu Question Answering System</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Avirup Saha, Jaydeep Sen, Matheen Ahmed Pasha, Sumit Bhatia, Arvind Agarwal</span></li>
-    <li><span class="venue">IT Professional 2017</span><span class="pub-title">Cognitive Compliance for Financial Regulations</span><br>
-      <span class="pub-authors">Arvind Agarwal, <span class="me">Balaji Ganesan</span>, Ankush Gupta, Nitisha Jain, Hima P Karanam, Arun Kumar, Nishtha Madaan, Vitobha Munigala, Srikanth Tamilselvam</span></li>
-  </ol>
-
-  <h3>Workshop papers</h3>
-  <ol class="pubs">
-    <li><span class="venue">ICLR 2025 Workshop</span><span class="pub-title">Assessing Confidence in Large Language Models by Classifying Task Correctness using Similarity Features</span><br>
-      <span class="pub-authors">Debarun Bhattacharjya, <span class="me">Balaji Ganesan</span>, Junkyu Lee, Radu Marinescu</span></li>
-    <li><span class="venue">NeurIPS 2024 Workshop</span><span class="pub-title">Consistency-based Black-box Uncertainty Quantification for Text-to-SQL</span><br>
-      <span class="pub-authors">Debarun Bhattacharjya, <span class="me">Balaji Ganesan</span>, Michael Glass, Junkyu Lee, Radu Marinescu, Katya Mirylenka, Xiao Shou</span></li>
-    <li><span class="venue">IJCAI 2024 Workshop</span><span class="pub-title">A Framework for Agents Guiding Foundation Models through Knowledge and Reasoning</span><br>
-      <span class="pub-authors">Debarun Bhattacharjya, Junkyu Lee, Don Agravante, <span class="me">Balaji Ganesan</span>, Radu Marinescu</span></li>
-    <li><span class="venue">IJCAI 2024 LKM</span><span class="pub-title">InLegalLLaMA: Indian Legal Knowledge Enhanced Large Language Models</span><br>
-      <span class="pub-authors">Sudipto Ghosh, Devanshu Verma, <span class="me">Balaji Ganesan</span>, Purnima Bindal, Vikas Kumar, Vasudha Bhatnagar</span></li>
-    <li><span class="venue">ICLR 2022 Workshop</span><span class="pub-title">Document Structure aware Relational Graph Convolutional Networks for Ontology Population</span><br>
-      <span class="pub-authors">Abhay M Shalghar, Ayush Kumar, <span class="me">Balaji Ganesan</span>, Aswin Kannan, Akshay Parekh, Shobha G</span></li>
-    <li><span class="venue">NeurIPS 2021 CtrlGen</span><span class="pub-title">Fair Data Generation using Language Models with Hard Constraints</span><br>
-      <span class="pub-authors">SK Mainul Islam, Abhinav Nagpal, <span class="me">Balaji Ganesan</span>, Pranay Lohia</span></li>
-    <li><span class="venue">KDD 2021 KG Workshop</span><span class="pub-title">Similar Cases Recommendation using Legal Knowledge Graphs</span><br>
-      <span class="pub-authors">Jaspreet Singh Dhani, Ruchika Bhatt, <span class="me">Balaji Ganesan</span>, Parikshet Sirohi, Vasudha Bhatnagar</span></li>
-    <li><span class="venue">ICML 2021 XAI</span><span class="pub-title">Towards Automated Evaluation of Explanations in Graph Neural Networks</span><br>
-      <span class="pub-authors">Vanya BK, <span class="me">Balaji Ganesan</span>, Aniket Saxena, Devbrat Sharma, Arvind Agarwal</span></li>
-    <li><span class="venue">ICML 2021 XAI</span><span class="pub-title">Reimagining GNN Explanations with Ideas from Tabular Data</span><br>
-      <span class="pub-authors">Anjali Singh, Shamanth R Nayak K, <span class="me">Balaji Ganesan</span></span></li>
-    <li><span class="venue">PAKDD 2021 DARAI</span><span class="pub-title">Data Augmentation for Personal Knowledge Graph Population</span><br>
-      <span class="pub-authors">Lingraj S Vannur, <span class="me">Balaji Ganesan</span>, Lokesh Nagalapatti, Hima Patel</span></li>
-    <li><span class="venue">NeurIPS 2020 SpicyFL</span><span class="pub-title">Explainable Link Prediction for Privacy Preserving Contact Tracing</span><br>
-      <span class="pub-authors"><span class="me">Balaji Ganesan</span>, Hima Patel, Sameep Mehta</span></li>
-    <li><span class="venue">CIKM 2019 EYRE</span><span class="pub-title">Collective Learning From Diverse Datasets for Entity Typing in the Wild</span><br>
-      <span class="pub-authors">Abhishek Abhishek, Amar Prakash Azad, <span class="me">Balaji Ganesan</span>, Ashish Anand, Amit Awekar</span></li>
-  </ol>
-</section>
-
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="job">
-    <div class="what">Senior Research Engineer, <span class="org">IBM Software Innovation Lab</span>, Bengaluru</div>
-    <div class="when">Feb 2026 &ndash; present</div>
-    <ul>
-      <li>Leading Unified Knowledge Graph research for IBM Automation products (Concert Protect, Concert Infragraph), plus Map-Reflect and ICeBERG.</li>
-      <li>IBM Master Inventor, 2026.</li>
-    </ul>
-  </div>
-  <div class="job">
-    <div class="what">Senior Research Engineer, <span class="org">IBM Research</span>, Bengaluru</div>
-    <div class="when">May 2021 &ndash; Jan 2026</div>
-    <ul>
-      <li>Uncertainty quantification for text-to-SQL; text-to-GraphQL multi-agent systems; GraphQL and text-to-SQL post-training for IBM Granite models.</li>
-      <li>Co-lead for IBM Research Lab internship hiring in 2024 (61 research interns). Mentored over 25 students; recognized by IBM University Relations for mentoring.</li>
-      <li>Co-authored the NASSCOM Responsible AI toolkit, including the Responsible AI Architect&rsquo;s Guide.</li>
-    </ul>
-  </div>
-  <div class="job">
-    <div class="what">Advisory Research Engineer, <span class="org">IBM Research</span>, Bengaluru</div>
-    <div class="when">Mar 2016 &ndash; Apr 2021</div>
-    <ul>
-      <li>Co-led a 12-member team on GNNs and explainability for IBM Match 360 (large entity explanation, entity matching, link prediction).</li>
-      <li>NLP for enterprise knowledge graphs: PII de-identification in medical text, fine-grained personal data entity classification, and Anu question answering for regulatory compliance with Equitas Bank.</li>
-    </ul>
-  </div>
-  <div class="job">
-    <div class="what">Machine Learning Engineer, <span class="org">Near</span>, Bengaluru</div>
-    <div class="when">Feb 2015 &ndash; Nov 2015</div>
-    <ul><li>Led a 7-member team building the AllSpark data management platform; user profiling on time-series data from ad exchanges.</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Tech Lead, <span class="org">Yahoo</span>, Bangalore</div>
-    <div class="when">Aug 2012 &ndash; Dec 2014</div>
-    <ul><li>Built an ad query optimization system for long search queries with Yahoo Labs Haifa, which significantly increased revenue on Yahoo Answers and Yahoo Local. Led the Traffic Protection system for Yahoo Partner Ads.</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Founding Engineer, <span class="org">iYotta Software</span>, Bangalore</div>
-    <div class="when">Jul 2010 &ndash; Jun 2012</div>
-    <ul><li>One of three members of a news recommendation and e-commerce startup; built NLP applications (news classification, intent prediction) for inagist.com.</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Search Engineer, <span class="org">Guruji.com</span>, Bangalore</div>
-    <div class="when">May 2008 &ndash; Jul 2010</div>
-    <ul><li>Query-deserves-freshness in web search; the AdGuru platform, which later became AdIQuity (acquired by Flipkart).</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Software Engineer, <span class="org">OnMeta Inc</span>, Santa Monica, CA</div>
-    <div class="when">Jul 2006 &ndash; May 2008</div>
-    <ul><li>Product matching for biggerboat.com and an ad campaign management system for sponsored search.</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Graduate Research Assistant, <span class="org">University of Arizona</span>, Tucson</div>
-    <div class="when">Aug 2004 &ndash; Jun 2006</div>
-    <ul><li>With Prof. Suvrajeet Sen (Arizona MURI) on a network war simulation game for game theory research, and with Prof. Chris Impey (Steward Observatory) on astronomica.org.</li></ul>
-  </div>
-  <div class="job">
-    <div class="what">Software Engineer, <span class="org">Barry Wehmiller</span>, Chennai</div>
-    <div class="when">May 2003 &ndash; Jul 2004</div>
-  </div>
+<section id="mentoring">
+  <h2>Mentoring</h2>
+  <ul class="plain">
+    <li>Mentored over 25 students; recognized by IBM University Relations for mentoring.</li>
+    <li>Co-lead for IBM Research Lab internship hiring in 2024, managing 61 research interns.</li>
+  </ul>
 </section>
 
 <section id="education">

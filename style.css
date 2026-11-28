@@ -134,3 +134,18 @@ footer {
   nav.top { display: none; }
   a { color: var(--text); }
 }
+
+/* Research themes */
+.theme { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.theme:last-child { border-bottom: 0; }
+.theme h4 { font-size: 18px; margin: 0 0 6px; }
+.theme p { margin: 6px 0; }
+.theme ul { margin: 6px 0; padding-left: 20px; }
+.theme li { margin: 3px 0; }
+.related { margin-top: 10px; font-size: 14.5px; color: var(--muted); }
+.related .label { font-weight: 700; color: var(--muted); margin-right: 4px; }
+.related .venue { font-size: 12px; margin: 0 2px 0 0; }
+.related-item { display: block; margin: 3px 0; }
+
+/* Active nav item */
+nav.top a.current { color: var(--text); font-weight: 700; }
